@@ -1,0 +1,116 @@
+level,attempt,label,result,coins_start,offers,continues_bought,add_tray_bought,coins_end,x2_shown,x2_pressed,ad_after,seconds_since_previous_ad,source
+1,1,,win,1000,0,0,0,1000,False,False,no,,recording
+2,1,,win,1040,0,0,0,1040,False,False,no,,recording
+3,1,,win,1080,0,0,0,1080,False,False,no,,recording
+4,1,,win,1120,0,0,0,1120,False,False,no,,recording
+5,1,,win,1160,0,0,0,1160,False,False,no,,recording
+6,1,,win,1200,0,0,0,1200,False,False,no,,recording
+7,1,,win,1240,0,0,0,1240,False,False,,,recording
+8,1,,win,1280,0,0,0,1280,False,False,no,,recording
+9,1,,win,1320,0,0,0,1320,False,False,no,,recording
+10,1,,win,1360,0,0,0,1360,True,False,no,,recording
+11,1,,win,1400,0,0,0,1400,True,False,no,,recording
+12,1,,win,1440,0,0,0,1440,True,False,no,,recording
+13,1,,win,1480,0,0,0,,,,,,recording
+14,1,,win,1520,0,0,0,1520,True,False,no,,recording
+15,1,Hard,win,1560,0,0,0,1560,True,False,no,,recording
+16,1,,win,1600,0,0,0,1600,True,False,no,,recording
+17,1,,win,1640,0,0,0,1640,True,False,no,,recording
+18,1,,win,1680,0,0,0,1680,True,False,no,,recording
+19,1,,win,1720,0,0,0,1720,True,False,yes,,recording
+20,1,Very Hard,win,1760,0,0,0,1760,True,False,yes,153,recording
+21,1,,win,1800,0,0,0,1800,True,False,no,38,recording
+22,1,,win,1840,0,0,0,1840,True,False,yes,90,recording
+23,1,,win,1880,0,0,0,1880,True,False,yes,86,recording
+24,1,,win,1920,0,0,0,1920,True,False,yes,64,recording
+25,1,Hard,loss,1960,1,0,0,1960,,,yes,149,recording
+25,2,Hard,win,1960,1,1,0,1060,True,False,yes,226,recording
+26,1,,win,1100,0,0,0,1100,True,False,yes,,recording
+27,1,,win,1140,0,0,0,1140,True,False,yes,75,recording
+28,1,,win,1180,1,1,0,280,True,False,yes,204,recording
+29,1,,win,320,0,0,0,320,True,False,yes,63,recording
+30,1,Very Hard,loss,360,1,0,0,360,,,yes,188,recording
+30,2,Very Hard,win,360,0,0,0,360,True,False,yes,208,recording
+31,1,,win,400,0,0,0,400,True,False,yes,70,recording
+32,1,,win,440,0,0,0,440,True,False,no,43,recording
+33,1,,win,480,0,0,0,480,True,False,yes,126,recording
+34,1,,win,520,0,0,0,520,True,False,yes,58,recording
+35,1,Hard,loss,560,1,0,0,560,,,yes,184,recording
+35,2,Hard,loss,560,1,0,0,560,,,yes,108,recording
+35,3,Hard,loss,560,1,0,0,560,,,,28,recording
+35,4,Hard,win,560,0,0,0,560,True,False,yes,,recording
+36,1,,win,600,0,0,0,600,True,False,yes,116,recording
+37,1,,win,640,0,0,0,640,True,False,yes,86,recording
+38,1,,loss,680,1,0,0,680,,,yes,75,recording
+38,2,,win,680,0,0,0,680,True,False,yes,271,recording
+39,1,,win,720,0,0,0,720,True,False,yes,71,recording
+40,1,Very Hard,win,810,0,0,0,810,True,False,yes,131,recording
+41,1,,win,850,0,0,0,850,True,False,no,,recording
+42,1,,win,890,0,0,0,890,True,False,yes,,recording
+43,1,,win,930,0,0,0,930,True,False,yes,180,recording
+44,1,,win,970,0,0,0,970,True,False,yes,83,recording
+45,1,Hard,win,1010,1,1,0,110,True,False,yes,217,recording
+46,1,,win,200,0,0,0,200,True,False,yes,167,recording
+47,1,,win,240,0,0,0,240,True,False,yes,134,recording
+48,1,,win,280,0,0,0,280,True,False,yes,171,recording
+49,1,,win,320,0,0,0,320,True,False,yes,150,recording
+50,1,Ultra Hard,loss,360,1,0,0,360,,,yes,54,recording
+50,2,Ultra Hard,loss,360,1,0,0,360,,,yes,108,recording
+50,3,Ultra Hard,win,360,0,0,0,360,True,False,yes,241,recording
+51,1,,win,500,0,0,0,500,True,False,yes,90,recording
+52,1,,win,540,0,0,0,540,True,False,yes,159,recording
+53,1,,win,580,0,0,0,580,True,False,yes,203,recording
+54,1,,win,720,0,0,0,720,True,False,yes,165,recording
+55,1,Hard,win,760,0,0,0,760,True,False,yes,411,recording
+56,1,,win,800,0,0,0,800,True,False,yes,91,recording
+57,1,,loss,840,1,0,0,840,,,yes,116,recording
+57,2,,win,840,0,0,0,840,True,False,yes,115,recording
+58,1,,loss,880,1,0,0,880,,,yes,185,recording
+58,2,,win,880,0,0,0,880,True,False,yes,213,recording
+59,1,,win,920,0,0,0,920,True,False,yes,69,recording
+60,1,Very Hard,win,960,0,0,0,960,True,False,,324,recording
+61,1,,win,1000,0,0,0,1000,True,False,yes,,recording
+62,1,,win,1040,0,0,0,1040,True,False,yes,183,recording
+63,1,,win,1080,1,1,0,180,True,False,yes,261,recording
+64,1,,win,220,0,0,0,220,True,False,yes,149,recording
+65,1,Hard,win,260,0,0,0,260,True,False,yes,,recording
+66,1,,win,300,0,0,0,300,True,False,yes,126,recording
+67,1,,win,340,0,0,0,340,True,False,yes,156,recording
+68,1,,win,380,0,0,0,380,True,False,yes,319,recording
+69,1,,win,420,0,0,0,420,True,False,yes,111,recording
+70,1,Very Hard,win,510,0,0,0,510,True,False,yes,283,recording
+71,1,,win,550,0,0,0,550,True,False,yes,53,recording
+72,1,,win,590,0,0,0,590,True,False,yes,56,recording
+73,1,,win,730,0,0,0,730,True,False,yes,204,recording
+74,1,,win,770,0,0,0,770,True,False,yes,68,recording
+75,1,Hard,win,810,0,0,0,810,True,False,yes,246,recording
+76,1,,win,850,0,0,0,850,True,False,yes,89,recording
+77,1,,win,890,0,0,0,890,True,False,yes,83,recording
+78,1,,win,1930,0,0,0,1930,True,False,yes,274,recording
+79,1,,win,1970,0,0,0,1970,True,False,yes,143,recording
+80,1,Very Hard,win,2010,1,1,0,1110,True,False,yes,363,recording
+81,1,,win,1450,0,0,0,1450,True,False,yes,,recording
+82,1,,win,1490,0,0,0,1490,True,False,yes,177,recording
+83,1,,win,1530,1,1,0,630,True,False,yes,251,recording
+84,1,,win,670,0,0,0,670,True,False,yes,286,recording
+85,1,Hard,win,760,0,0,0,760,True,False,yes,512,recording
+86,1,,win,800,0,0,0,800,True,False,yes,297,recording
+87,1,,win,840,0,0,0,840,True,False,yes,272,recording
+88,1,,win,1710,0,0,0,1710,,False,,,notes
+89,1,,win,1750,1,1,0,850,,False,,,notes
+90,1,Very Hard,loss,890,1,0,0,890,,,yes,,recording
+90,2,Very Hard,loss,890,1,0,0,890,,,yes,125,recording
+90,3,Very Hard,loss,890,1,0,0,890,,,yes,,recording
+90,4,Very Hard,win,890,0,0,1,590,True,False,yes,198,recording
+91,1,,win,680,0,0,0,680,True,False,yes,65,recording
+92,1,,win,720,0,0,0,720,True,False,yes,97,recording
+93,1,,win,760,0,0,0,760,True,False,yes,183,recording
+94,1,,win,800,0,0,0,800,True,False,yes,74,recording
+95,1,Hard,loss,840,1,0,1,540,,,yes,206,recording
+95,2,Hard,win,540,0,0,1,240,True,False,yes,,recording
+96,1,,win,280,0,0,0,280,True,False,yes,127,recording
+97,1,,win,320,0,0,0,320,True,False,yes,214,recording
+98,1,,win,360,0,0,0,360,True,False,yes,222,recording
+99,1,,win,400,0,0,0,400,True,False,yes,,recording
+100,1,Ultra Hard,loss,440,1,0,0,440,,,yes,189,recording
+100,2,Ultra Hard,win,440,0,0,1,140,True,False,yes,596,recording

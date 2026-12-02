@@ -1,0 +1,23 @@
+level,attempt,balance,price,short_by,decision,balance_after,loss_warning_screen,seconds_on_offer,real_money_cards,source
+25,1,1960,900,0,declined,,False,18,Fail Offer TRY 299.99,recording
+25,2,1960,900,0,bought,1060,False,6,Fail Offer TRY 299.99,recording
+28,1,1180,900,0,bought,280,False,17,Fail Offer TRY 299.99,recording
+30,1,360,900,540,declined,,False,3,Fail Offer TRY 299.99,recording
+35,1,560,900,340,declined,,True,6,Fail Offer TRY 299.99,recording
+35,2,560,900,340,declined,,False,1,Fail Offer TRY 299.99,recording
+35,3,560,900,340,declined,,False,2,Fail Offer TRY 299.99,recording
+38,1,680,900,220,declined,,True,5,Fail Offer TRY 299.99,recording
+45,1,1010,900,0,bought,110,False,2,Black Friday TRY 149.99,recording
+50,1,360,900,540,declined,,True,10,Black Friday TRY 149.99; Fail Offer TRY 299.99,recording
+50,2,360,900,540,declined,,False,2,Black Friday TRY 149.99; Fail Offer TRY 299.99,recording
+57,1,840,900,60,declined,,False,9,Black Friday TRY 149.99; Fail Offer TRY 299.99,recording
+58,1,880,900,20,declined,,True,7,Black Friday TRY 149.99; Fail Offer TRY 299.99,recording
+63,1,1080,900,0,bought,180,True,10,Cyber Monday Offer TRY 99.99; Fail Offer TRY 299.99,recording
+80,1,2010,900,0,bought,1110,False,2,Cyber Monday Offer TRY 99.99,recording
+83,1,1530,900,0,bought,630,False,2,Fail Offer TRY 299.99,recording
+89,1,1750,900,0,bought,850,,,,notes
+90,1,890,900,10,declined,,True,4,Fail Offer TRY 299.99; Christmas Pass TRY 499.99,recording
+90,2,890,900,10,declined,,False,1,Fail Offer TRY 299.99,recording
+90,3,890,900,10,declined,,False,2,Fail Offer TRY 299.99,recording
+95,1,540,900,360,declined,,True,3,Fail Offer TRY 299.99,recording
+100,1,440,900,460,declined,,True,5,Fail Offer TRY 299.99; Christmas Pass TRY 499.99,recording
