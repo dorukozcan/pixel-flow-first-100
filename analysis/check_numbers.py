@@ -69,6 +69,14 @@ check("level 90 fourth attempt: 890 -> 590", [(n(a["coins_start"]), n(a["coins_e
 check("level 90: three losses at 890 before it", [(a["attempt"], n(a["coins_start"])) for a in losses if a["level"] == "90"],
       [("1", 890), ("2", 890), ("3", 890)])
 
+# level 35 (README section "Level 35: what filled the slots"; its slot and counter readings come from the frames, not the tables)
+l35 = [a for a in att if a["level"] == "35"]
+check("level 35 attempts: result and starting balance", [(a["attempt"], a["result"], n(a["coins_start"])) for a in l35],
+      [("1", "loss", 560), ("2", "loss", 560), ("3", "loss", 560), ("4", "win", 560)])
+check("level 35: continues and Add Trays bought", sum(n(a["continues_bought"]) + n(a["add_tray_bought"]) for a in l35), 0)
+check("level 35 offers: balance, price, coins short, decision",
+      [(n(o["balance"]), o["price"], n(o["short_by"]), o["decision"]) for o in off if o["level"] == "35"], [(560, "900", 340, "declined")] * 3)
+
 # x2 button
 w10 = [a for a in wins if int(a["level"]) >= 10]
 checked = [a for a in w10 if a["x2_shown"] in ("True", "False")]

@@ -12,6 +12,7 @@ This is an independent player study of one new account's first 100 levels (iPhon
 - **One continue offer, one price.** Running out of space always opened the same offer: "Clear conveyor and open up slots to keep playing!" for 900 coins, next to real-money cards (Fail Offer, 2,700 coins for TRY 299.99, on most; Black Friday TRY 149.99, Cyber Monday Offer TRY 99.99 and Christmas Pass TRY 499.99 on some days). There were 22 offers, 21 of them on the recordings. My balance covered 8 and I bought 7: six on the recordings, and one on level 89 that comes from my play notes and matches the 900-coin drop in the balance. The covered offer I closed was my first loss at level 25, where I wanted to try again on my own.
 - **Short of coins.** The other 14 offers came when I had less than 900 coins, on 9 different levels. Three times on level 90 I was 10 coins short; on level 57 I was 60 short and on level 58, 20.
 - **Add Tray.** Add Tray is an in-level tool the game introduces at level 7: for 300 coins it adds a sixth tray to the conveyor (the counter goes from n/5 to n/6). I first bought it on the fourth attempt at level 90 and won. In all I bought it in 4 attempts and won 3: at level 95 I bought it and still lost, then bought it again and won.
+- **Level 35.** Three losses in a row with 560 coins, 340 short of the continue. At each loss, one or two of the five waiting slots held a pig with 0 ammo that was linked to a pig with ammo left. Details: [Level 35: what filled the slots](#level-35-what-filled-the-slots).
 - **What a loss puts at stake.** Some loss screens said what I would lose: "You will lose the strike in Pixel Arena!" on level 35, and "You will lose your Medal Rush streak." followed by "You will lose your checkpoint progress." on level 90. From level 71 a Fire Quest event paid coins for 7 levels without a loss: 1,000 coins after level 77 and 830 after level 87.
 - **The payment sheet.** Four times a quick tap on an offer screen opened Apple's payment sheet (levels 50, 57, 58 and 63). I cancelled each one. In my log, the sheet opening never meant I wanted to buy.
 - **Ads.** There were no ads until the level 19 win. From then on, a full-screen ad followed 76 of the 79 wins whose next screen I recorded, and all 14 such losses. The shortest gap between consecutive ads in the same recording was 63 seconds. The three wins without one came 38 and 43 seconds after an ad (levels 21 and 32) or just after I started a recording (level 41). The median ad lasted 11 seconds; three playable ads stayed on screen for 87, 107 and 156 seconds, which may include time I spent away from the phone.
@@ -20,6 +21,7 @@ This is an independent player study of one new account's first 100 levels (iPhon
 **In my own words** (my recollections after playing)
 
 - On level 25 I had the coins, but I closed the first offer because I wanted to beat the level myself. At the second loss I gave in and bought.
+- On level 35 I sent another pink while trays were free, to bring up the colours below it. Pink and white were not the colours I needed; most of what was left was other colours.
 - At levels 80 and 83 I bought the continue to keep my streak. Losing a streak is a strong threat in games like this, and it pushed me towards buying.
 - 900 coins rarely built up, so on level 90 I spent 300 coins on a tray while I could still play.
 - I never pressed x2. I hate watching ads, the reward did not change that, and 40 more coins did not seem worth it.
@@ -41,6 +43,23 @@ The question: for a player who cannot afford the 900-coin continue, does a remin
 - **Decision.** The minimum lift and the guardrail limits are set before launch. The hint ships only if it clears the lift and stays within every guardrail; if the result is inconclusive, the current flow stays.
 - **Why the start of the retry.** The 900-coin continue clears the conveyor and opens up slots; Add Tray adds one tray of capacity. From the recordings I cannot tell whether more capacity would let a player go on once the board is already stuck. I used Add Tray almost two minutes into the next attempt; I would test whether one hint at the start of that retry helps players pass the level.
 - **Not from this data.** One account and four Add Tray attempts, three won and one lost, cannot give an effect size or a sample size.
+
+## Level 35: what filled the slots
+
+Level 35 is labelled Hard. I lost it three times in a row and won on the fourth attempt. Every attempt started with 560 coins, so all three continue offers were 340 coins out of reach (3 of the 14 short offers above). I bought no continue and no Add Tray on this level.
+
+How a loss happens: I send pigs from the lanes onto the conveyor, and each pig shoots the cubes of its own colour. The number on a pig is the ammo it has left. A pig that comes back with ammo waits in one of five slots. The counter by the conveyor shows how many of its five trays are free. In all three losses, the game said OUT OF SPACE when the five slots were full.
+
+![Level 35: the slots before each of the three losses, and attempt 4 with the slots empty](figures/level_35.png)
+
+- **What filled the slots.** In every loss, the slots held at least one pig with 0 ammo, linked to a pig that still had ammo: black 0 in attempt 1, cyan 0 and black 0 in attempt 2, cyan 0 in attempt 3. Linked pigs travel together, so a pig with nothing left to shoot came back with its partner and took a slot.
+- **Room on the conveyor.** On the last frame before OUT OF SPACE, the counter read 4/5 in attempts 2 and 3: four of the five trays were free. In attempt 1 it read 0/5.
+- **My choice in attempt 3.** The conveyor was empty and two slots were taken, by a pink with 10 and a white with 15. I sent another pink, to bring up the colours behind it while trays were free. Some pigs further back showed only a question mark, so I could not see what would come. About 12 seconds later all five slots were full: pink 10, white 16, cyan 0 linked to white 19, and pink 2.
+- **Attempt 4.** At the same point the slots held the same pink 10 and white 15, and the front row differed in one lane. This time I sent the purple and black pair first. Four slots filled here too; later all five were empty (panel 4), and I won. This is one player's run: it does not show why I won.
+
+**The product question.** Should the game warn players before digging fills the slots, or let them learn it? I would measure first: when OUT OF SPACE opens, how often does a slot hold a pig with 0 ammo, and on which levels? I checked only these three losses. If it is common, the test I would consider is a one-time tip the first time a pig with 0 ammo takes a slot, judged on level completion, with coin and real-money spending as guardrails.
+
+The slot contents and counter readings were read by eye on the frames; they are not in the tables. The attempts, balances and offers are, and `check_numbers.py` checks them.
 
 ## Level by level
 
@@ -65,6 +84,7 @@ The full scorecard, metric by metric with its source: [scorecard.md](scorecard.m
 |---|---|
 | `memo/out_of_space.md`, `.pdf` | The one-page note |
 | `figures/level_90.png` | The four level 90 moments at the top, each one frame of a recording, cropped to the game's screen. The captions repeat the tables |
+| `figures/level_35.png` | The last frame before each of the three level 35 losses, and one frame of attempt 4, cropped to the game's screen. The rings mark pigs with 0 ammo |
 | `figures/first_100_levels.png` | The level-by-level chart, drawn from the tables |
 | `data/attempts.csv` | One row per attempt (115): level, attempt number, label, result, balance, continues, Add Tray purchases, the x2 button, the ad after it, source |
 | `data/offers.csv` | One row per continue offer (22): balance, price, coins short, decision, seconds on the offer, real-money cards on the screen, source |
@@ -103,7 +123,7 @@ python3 analysis/make_figure.py
 2. [`video_ocr.swift`](https://github.com/dorukozcan/royal-kingdom-first-100/blob/main/analysis/video_ocr.swift) from the Royal Kingdom repository takes one frame per second and runs Apple's on-device text recognition on it.
 3. `parse_pf.py` recognises the game's screens by their fixed English text: the level header, OUT OF SPACE, the loss screen, the win screen and the coin balance. An ad is a run of frames between the game's own screens that shows an ad's badge or call to action, or, right after a win or a loss, a run of five seconds or more that is none of the game's screens. `audit_recount.py` recounts the ads without the parser's ad vocabulary, from the gaps between game screens, and agrees on the same 90.
 4. The x2 button carries no text the OCR could read, so `x2_probe.py` reads its colour on each win screen.
-5. I checked the recorded offer screens by eye. Prices and cards were read from the screen. One more continue, on level 89, comes from my play notes and is consistent with the balance change between recordings; the tables mark each row's origin in their `source` column.
+5. I checked the recorded offer screens by eye. Prices and cards were read from the screen. One more continue, on level 89, comes from my play notes and is consistent with the balance change between recordings; the tables mark each row's origin in their `source` column. On level 35 I also read the slots and the conveyor counter by eye on the last frame before each offer.
 
 The OCR tool is Swift and the analysis scripts are Python, written with Claude Code.
 
